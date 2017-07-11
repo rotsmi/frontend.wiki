@@ -6,4 +6,4 @@ This is a page for sharing topics on React
 
 ### Egghead Topics
 * react-fundamentals: 
-** 01-development-environment-setup
+1. 01-development-environment-setup
